@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "(1+x+x^2+...)(1+x^2+x^4+...)(1+x^3+x^6+...)...",
+      "id": "product",
+      "lean_fragment": "(Nat.Partition.genFun (gardenWeight37222 negative)).coeff n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "change some of the plus signs to minus signs",
+      "id": "sign",
+      "lean_fragment": "if negative i j then -1 else 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Now change some of the plus signs to minus signs.",
+      "id": "any",
+      "lean_fragment": "∀ negative : ℕ → ℕ → Bool, ∀ n : ℕ,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "coefficients congruent, mod 2",
+      "id": "parity",
+      "lean_fragment": "(gardenCoeff37222 negative n : ZMod 2) = (Fintype.card (Nat.Partition n) : ZMod 2)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-b885ae8c664bb77e3a0e9bfa51c9daed6a61e241",
+  "reading": {
+    "en": {
+      "contribution": "Any signing that meets the proposed bound must give exactly zero at every degree with an even partition count.",
+      "credit": "David S. Newman states the parity observation in Open Problem Garden. The submitting team independently checked it in Lean.",
+      "motivation": "Each partition contributes one signed unit. Reduction modulo two removes the sign.",
+      "statement": "Let $a_s(n)$ be the coefficient of $x^n$ in $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$, where each $s(i,j)$ is $1$ or $-1$. For every signing $s$ and every integer $n\\ge0$, $a_s(n)\\equiv p(n)\\pmod{2}$, where $p(n)$ counts unrestricted partitions of $n$.",
+      "title": "Parity of independently signed partition coefficients"
+    },
+    "zh": {
+      "contribution": "只要满足猜想的系数界，分拆数为偶数的各次系数就都必须为零。",
+      "credit": "David S. Newman 在 Open Problem Garden 上指出这一奇偶性。投稿团队另在本地用 Lean 验证了该结论。",
+      "motivation": "每个分拆贡献一个带符号的单位。模二化简后两种符号的贡献相同。",
+      "statement": "设 $s(i,j)$ 各取 $1$ 或 $-1$，记 $a_s(n)$ 为 $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$ 中 $x^n$ 的系数。对每种符号选择和每个整数 $n\\ge0$，都有 $a_s(n)\\equiv p(n)\\pmod{2}$，其中 $p(n)$ 为 $n$ 的普通分拆数。",
+      "title": "独立选取符号后分拆系数的奇偶性"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-153119-F297-ParityOfIndependentlySignedPartitionCoefficients",
+  "review_scope": {
+    "boundary_cases": "At degree zero the empty partition contributes the empty product one. A part not used contributes one. There is no sign choice for a constant term.",
+    "correspondence": {
+      "conclusion": "The signed coefficient and the number of partitions of the same integer have the same image modulo two.",
+      "correspondence": "The total exponent is the size of the partition. Conversely the exponents selected from the factors recover all multiplicities uniquely. Thus the partition sum computes each coefficient even for a completely irregular signing.",
+      "definitions": "A partition chooses a multiplicity for every part size. Selecting the corresponding term from each factor gives one monomial. Its weight uses one sign per distinct size, at the full multiplicity.",
+      "hypotheses": "Each Boolean entry selects exactly one of the two integer signs. The values on unused indices can be extended arbitrarily.",
+      "reviewer": "site-review-p3BI576uOYcjZ661O9WTw_vRvzNNPj8M234Masl6xj0",
+      "scope": "The assertion ranges over every signing. No coefficient bound is assumed.",
+      "source_statement": "Let $a_s(n)$ be the coefficient of $x^n$ in $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$, where each $s(i,j)$ is $1$ or $-1$. For every signing $s$ and every integer $n\\ge0$, $a_s(n)\\equiv p(n)\\pmod{2}$, where $p(n)$ counts unrestricted partitions of $n$."
+    },
+    "dependencies": "Nat.Partition.coeff_genFun sums the product of weights over the support of each multiplicity function. Nat.Partition.hasProd_genFun identifies this series with the product of the signed factors.",
+    "domains": "Part size and positive multiplicity are independent natural indices. The sign function is defined on all pairs. Only pairs with both indices positive contribute.",
+    "nonvacuity": "The constant positive choice gives the ordinary partition series. Its coefficient of degree two is two. The two partitions of two can instead be given opposite weights by changing the term of degree two in the first factor.",
+    "preparer": "site-publication-b885ae8c664bb77e3a0e9bfa51c9daed6a61e241",
+    "reviewer": "site-review-p3BI576uOYcjZ661O9WTw_vRvzNNPj8M234Masl6xj0",
+    "source_sha256": "001be0bb4f4206a96590451a969df39da33378e9306da7e2897e4a9613385311",
+    "target_digest": "0402f004c864e0669cf8740594a4621b3ec6e0a165b817ea387a290cc8da0fe4"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "David S. Newman"
+    ],
+    "locator": "Open Problem Garden, node 37222, Problem, parity statement",
+    "path": "README.md",
+    "prior_credit": "David S. Newman states the parity observation in Open Problem Garden. The submitting team independently checked it in Lean.",
+    "revision": "b885ae8c664bb77e3a0e9bfa51c9daed6a61e241",
+    "sha256": "001be0bb4f4206a96590451a969df39da33378e9306da7e2897e4a9613385311"
+  },
+  "source_digest": "001be0bb4f4206a96590451a969df39da33378e9306da7e2897e4a9613385311",
+  "sources": {
+    "README.md": {
+      "sha256": "001be0bb4f4206a96590451a969df39da33378e9306da7e2897e4a9613385311"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.ZMod.Basic\nimport Mathlib.Combinatorics.Enumerative.Partition.GenFun\n\ndef gardenWeight37222 (negative : ℕ → ℕ → Bool) (i j : ℕ) : ℤ :=\n  if negative i j then -1 else 1\n\nnoncomputable def gardenCoeff37222 (negative : ℕ → ℕ → Bool) (n : ℕ) : ℤ :=\n  (Nat.Partition.genFun (gardenWeight37222 negative)).coeff n\n\ndef wishpool_target_prop : Prop :=\n  ∀ negative : ℕ → ℕ → Bool, ∀ n : ℕ,\n    (gardenCoeff37222 negative n : ZMod 2) = (Fintype.card (Nat.Partition n) : ZMod 2)\n",
+    "state": "preparing",
+    "target_digest": "0402f004c864e0669cf8740594a4621b3ec6e0a165b817ea387a290cc8da0fe4"
+  },
+  "target_id": "proposition"
+}
