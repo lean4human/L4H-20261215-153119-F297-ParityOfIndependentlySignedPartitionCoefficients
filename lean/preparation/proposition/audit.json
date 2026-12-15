@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty partition gives coefficient one at degree zero. Unused sign choices at zero indices cannot affect the generating series.",
+      "clause": "product",
+      "conclusion": "The weighted product formula uses one factor for each part size and a monomial of degree equal to the size times its multiplicity.",
+      "definitions": "A Boolean determines whether the coefficient of that positive part and multiplicity is minus one or one.",
+      "dependencies": "Mathlib's coefficient formula sums products over all partitions. Each factor casts to one in the ring of integers modulo two.",
+      "hypotheses": "The infinite product has fixed constant term one in each factor. A given degree depends on finitely many positive part and multiplicity pairs.",
+      "nonvacuity": "The all-positive choice recovers the ordinary generating function, and the argument also covers every mixture of positive and negative signs.",
+      "quantifiers": "Quantification ranges over every table of signs before every nonnegative coefficient degree. No condition on the sign table is required.",
+      "scope_and_credit": "Newman's archived Problem states parity before posing the global signing conjecture. This preliminary identity does not resolve the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty partition gives coefficient one at degree zero. Unused sign choices at zero indices cannot affect the generating series.",
+      "clause": "sign",
+      "conclusion": "Only signs of nonconstant monomials may change. The coefficient attached to every occurring part and multiplicity is either one or minus one.",
+      "definitions": "A Boolean determines whether the coefficient of that positive part and multiplicity is minus one or one.",
+      "dependencies": "Mathlib's coefficient formula sums products over all partitions. Each factor casts to one in the ring of integers modulo two.",
+      "hypotheses": "The infinite product has fixed constant term one in each factor. A given degree depends on finitely many positive part and multiplicity pairs.",
+      "nonvacuity": "The all-positive choice recovers the ordinary generating function, and the argument also covers every mixture of positive and negative signs.",
+      "quantifiers": "Quantification ranges over every table of signs before every nonnegative coefficient degree. No condition on the sign table is required.",
+      "scope_and_credit": "Newman's archived Problem states parity before posing the global signing conjecture. This preliminary identity does not resolve the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty partition gives coefficient one at degree zero. Unused sign choices at zero indices cannot affect the generating series.",
+      "clause": "any",
+      "conclusion": "The universal sign table allows independent choices for all positive indices and includes tables with infinitely many negative signs.",
+      "definitions": "A Boolean determines whether the coefficient of that positive part and multiplicity is minus one or one.",
+      "dependencies": "Mathlib's coefficient formula sums products over all partitions. Each factor casts to one in the ring of integers modulo two.",
+      "hypotheses": "The infinite product has fixed constant term one in each factor. A given degree depends on finitely many positive part and multiplicity pairs.",
+      "nonvacuity": "The all-positive choice recovers the ordinary generating function, and the argument also covers every mixture of positive and negative signs.",
+      "quantifiers": "Quantification ranges over every table of signs before every nonnegative coefficient degree. No condition on the sign table is required.",
+      "scope_and_credit": "Newman's archived Problem states parity before posing the global signing conjecture. This preliminary identity does not resolve the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty partition gives coefficient one at degree zero. Unused sign choices at zero indices cannot affect the generating series.",
+      "clause": "parity",
+      "conclusion": "Both possible weights become one after reduction modulo two. The contribution of each partition therefore becomes one.",
+      "definitions": "A Boolean determines whether the coefficient of that positive part and multiplicity is minus one or one.",
+      "dependencies": "Mathlib's coefficient formula sums products over all partitions. Each factor casts to one in the ring of integers modulo two.",
+      "hypotheses": "The infinite product has fixed constant term one in each factor. A given degree depends on finitely many positive part and multiplicity pairs.",
+      "nonvacuity": "The all-positive choice recovers the ordinary generating function, and the argument also covers every mixture of positive and negative signs.",
+      "quantifiers": "Quantification ranges over every table of signs before every nonnegative coefficient degree. No condition on the sign table is required.",
+      "scope_and_credit": "Newman's archived Problem states parity before posing the global signing conjecture. This preliminary identity does not resolve the conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2e1cabd87fb45f6c7d5394b303e219115b823a0e5f0284ce0ebd7d74424bba9a",
+  "repository": "lean4human/L4H-20261215-153119-F297-ParityOfIndependentlySignedPartitionCoefficients",
+  "reviewer_operation": "site-review-p3BI576uOYcjZ661O9WTw_vRvzNNPj8M234Masl6xj0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The archived Problem asserts that arbitrary changes of plus signs to minus signs leave every signed coefficient congruent modulo two to the ordinary partition number. Mathlib's weighted partition series uses one sign for each positive part size and its actual nonzero multiplicity, and it ignores the unused zero indices. I checked the exact universal parity proposition in Lean.",
+  "source_digest": "001be0bb4f4206a96590451a969df39da33378e9306da7e2897e4a9613385311",
+  "target_id": "proposition"
+}
