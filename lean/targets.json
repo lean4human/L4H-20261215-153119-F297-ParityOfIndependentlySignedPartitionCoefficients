@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-153119-F297-ParityOfIndependentlySignedPartitionCoefficients",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "0402f004c864e0669cf8740594a4621b3ec6e0a165b817ea387a290cc8da0fe4",
+      "source": {
+        "revision": "b885ae8c664bb77e3a0e9bfa51c9daed6a61e241",
+        "path": "README.md",
+        "sha256": "001be0bb4f4206a96590451a969df39da33378e9306da7e2897e4a9613385311",
+        "authors": [
+          "David S. Newman"
+        ],
+        "locator": "Open Problem Garden, node 37222, Problem, parity statement",
+        "prior_credit": "David S. Newman states the parity observation in Open Problem Garden. The submitting team independently checked it in Lean."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $a_s(n)$ be the coefficient of $x^n$ in $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$, where each $s(i,j)$ is $1$ or $-1$. For every signing $s$ and every integer $n\\ge0$, $a_s(n)\\equiv p(n)\\pmod{2}$, where $p(n)$ counts unrestricted partitions of $n$.",
+          "title": "Parity of independently signed partition coefficients",
+          "value": "Any signing that meets the proposed bound must give exactly zero at every degree with an even partition count."
+        },
+        "zh": {
+          "statement": "设 $s(i,j)$ 各取 $1$ 或 $-1$，记 $a_s(n)$ 为 $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$ 中 $x^n$ 的系数。对每种符号选择和每个整数 $n\\ge0$，都有 $a_s(n)\\equiv p(n)\\pmod{2}$，其中 $p(n)$ 为 $n$ 的普通分拆数。",
+          "title": "独立选取符号后分拆系数的奇偶性",
+          "value": "只要满足猜想的系数界，分拆数为偶数的各次系数就都必须为零。"
+        }
+      }
+    }
+  }
 }
