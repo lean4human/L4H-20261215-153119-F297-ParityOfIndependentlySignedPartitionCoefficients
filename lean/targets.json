@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0402f004c864e0669cf8740594a4621b3ec6e0a165b817ea387a290cc8da0fe4",
-      "source": {
-        "revision": "b885ae8c664bb77e3a0e9bfa51c9daed6a61e241",
-        "path": "README.md",
-        "sha256": "001be0bb4f4206a96590451a969df39da33378e9306da7e2897e4a9613385311",
-        "authors": [
-          "David S. Newman"
-        ],
-        "locator": "Open Problem Garden, node 37222, Problem, parity statement",
-        "prior_credit": "David S. Newman states the parity observation in Open Problem Garden. The submitting team independently checked it in Lean."
-      },
       "reading": {
         "en": {
           "statement": "Let $a_s(n)$ be the coefficient of $x^n$ in $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$, where each $s(i,j)$ is $1$ or $-1$. For every signing $s$ and every integer $n\\ge0$, $a_s(n)\\equiv p(n)\\pmod{2}$, where $p(n)$ counts unrestricted partitions of $n$.",
@@ -35,7 +23,43 @@
           "title": "独立选取符号后分拆系数的奇偶性",
           "value": "只要满足猜想的系数界，分拆数为偶数的各次系数就都必须为零。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At degree zero the empty partition contributes the empty product one. A part not used contributes one. There is no sign choice for a constant term.",
+        "correspondence": {
+          "conclusion": "The signed coefficient and the number of partitions of the same integer have the same image modulo two.",
+          "correspondence": "The total exponent is the size of the partition. Conversely the exponents selected from the factors recover all multiplicities uniquely. Thus the partition sum computes each coefficient even for a completely irregular signing.",
+          "definitions": "A partition chooses a multiplicity for every part size. Selecting the corresponding term from each factor gives one monomial. Its weight uses one sign per distinct size, at the full multiplicity.",
+          "hypotheses": "Each Boolean entry selects exactly one of the two integer signs. The values on unused indices can be extended arbitrarily.",
+          "reviewer": "site-review-p3BI576uOYcjZ661O9WTw_vRvzNNPj8M234Masl6xj0",
+          "scope": "The assertion ranges over every signing. No coefficient bound is assumed.",
+          "source_statement": "Let $a_s(n)$ be the coefficient of $x^n$ in $\\prod_{i\\ge1}(1+\\sum_{j\\ge1}s(i,j)x^{ij})$, where each $s(i,j)$ is $1$ or $-1$. For every signing $s$ and every integer $n\\ge0$, $a_s(n)\\equiv p(n)\\pmod{2}$, where $p(n)$ counts unrestricted partitions of $n$."
+        },
+        "dependencies": "Nat.Partition.coeff_genFun sums the product of weights over the support of each multiplicity function. Nat.Partition.hasProd_genFun identifies this series with the product of the signed factors.",
+        "domains": "Part size and positive multiplicity are independent natural indices. The sign function is defined on all pairs. Only pairs with both indices positive contribute.",
+        "evidence": {
+          "audit_sha256": "ee601174a7fcaf958ef98c9953138e25758e5f8099d2c35c817f6609ca849000",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2e1cabd87fb45f6c7d5394b303e219115b823a0e5f0284ce0ebd7d74424bba9a"
+        },
+        "nonvacuity": "The constant positive choice gives the ordinary partition series. Its coefficient of degree two is two. The two partitions of two can instead be given opposite weights by changing the term of degree two in the first factor.",
+        "preparer": "site-publication-b885ae8c664bb77e3a0e9bfa51c9daed6a61e241",
+        "reviewer": "site-review-p3BI576uOYcjZ661O9WTw_vRvzNNPj8M234Masl6xj0",
+        "source_sha256": "001be0bb4f4206a96590451a969df39da33378e9306da7e2897e4a9613385311",
+        "target_digest": "0402f004c864e0669cf8740594a4621b3ec6e0a165b817ea387a290cc8da0fe4"
+      },
+      "source": {
+        "authors": [
+          "David S. Newman"
+        ],
+        "locator": "Open Problem Garden, node 37222, Problem, parity statement",
+        "path": "README.md",
+        "prior_credit": "David S. Newman states the parity observation in Open Problem Garden. The submitting team independently checked it in Lean.",
+        "revision": "b885ae8c664bb77e3a0e9bfa51c9daed6a61e241",
+        "sha256": "001be0bb4f4206a96590451a969df39da33378e9306da7e2897e4a9613385311"
+      },
+      "state": "ready",
+      "target_digest": "0402f004c864e0669cf8740594a4621b3ec6e0a165b817ea387a290cc8da0fe4"
     }
   }
 }
